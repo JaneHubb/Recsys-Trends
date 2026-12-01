@@ -1,0 +1,17 @@
+{
+ "ts": "2026-12-01T19:53:04+00:00",
+ "sources": {
+  "dblp": {
+   "ok": false,
+   "status": 202
+  },
+  "semantic_scholar": {
+   "ok": true,
+   "status": 200
+  },
+  "openreview": {
+   "ok": false,
+   "status": 403
+  }
+ }
+}

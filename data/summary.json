@@ -1,0 +1,770 @@
+{
+ "generated": "2026-12-01T19:53:06+00:00",
+ "data_date": null,
+ "next_update": "2027-05-20",
+ "prompt_version": "v1",
+ "judge_model": "claude-haiku-5-5",
+ "years": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "venues": [
+  {
+   "id": "RecSys",
+   "name": "ACM RecSys",
+   "color": 1,
+   "all_core": true,
+   "month": 9
+  },
+  {
+   "id": "SIGIR",
+   "name": "ACM SIGIR",
+   "color": 2,
+   "all_core": false,
+   "month": 7
+  },
+  {
+   "id": "KDD",
+   "name": "ACM KDD",
+   "color": 3,
+   "all_core": false,
+   "month": 8
+  },
+  {
+   "id": "WWW",
+   "name": "The Web Conference",
+   "color": 4,
+   "all_core": false,
+   "month": 4
+  },
+  {
+   "id": "WSDM",
+   "name": "ACM WSDM",
+   "color": 5,
+   "all_core": false,
+   "month": 2
+  },
+  {
+   "id": "CIKM",
+   "name": "ACM CIKM",
+   "color": 6,
+   "all_core": false,
+   "month": 11
+  },
+  {
+   "id": "NeurIPS",
+   "name": "NeurIPS",
+   "color": 7,
+   "all_core": false,
+   "month": 12
+  },
+  {
+   "id": "ICLR",
+   "name": "ICLR",
+   "color": 8,
+   "all_core": false,
+   "month": 4
+  }
+ ],
+ "counted_tracks": [
+  "applied",
+  "main",
+  "resource",
+  "short"
+ ],
+ "basis": {
+  "year": null,
+  "done": 0,
+  "total": 8,
+  "kind": null,
+  "missing": []
+ },
+ "in_progress": [],
+ "overview": {},
+ "sentences": [
+  "No venue has completed aggregation yet. The summary appears after the first update finishes."
+ ],
+ "counts": {
+  "RecSys": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "SIGIR": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "KDD": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "WWW": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "WSDM": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "CIKM": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "not held yet",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "NeurIPS": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "not held yet",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  },
+  "ICLR": {
+   "2018": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2019": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2020": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2021": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2022": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2023": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2024": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2025": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   },
+   "2026": {
+    "state": "planned",
+    "why": "no listing",
+    "total": 0,
+    "core": 0,
+    "related": 0,
+    "border": 0,
+    "pending": 0
+   }
+  }
+ },
+ "changelog": [
+  {
+   "date": "2026-12-01",
+   "kind": "monthly",
+   "core": 0,
+   "core_delta": 0,
+   "border_delta": 0,
+   "newly_done": []
+  }
+ ]
+}
